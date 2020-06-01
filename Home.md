@@ -1,3 +1,3 @@
-Welcome to the `pleio` wiki. If you are new to our software, you can find the files and commands needed to perform pleio in the example run page. If you want to know about the format of each input, see input format.
+Welcome to the `pleio` wiki. If you are new to our software, you can find the files and commands needed to perform pleio in the example run page. If you want to know about the format of each input, see [input format](https://github.com/hanlab-SNU/pleio/wiki/Input-format).
 
 `pleio` uses genetic correlation and error correlation as input. These matrices should use software, such as ldsc, that can obtain genetic (or non-genetic) correlations between traits using genomic(genotype) data.
