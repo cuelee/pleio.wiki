@@ -1,1 +1,3 @@
-Welcome to the pleio wiki. If you're just starting to use pleio, the tutorials on exemplary dataset; run pleio describe how to run pleio. 
+Welcome to the pleio `wiki`. If you are new to pleio, you can find the files and commands needed to perform pleio in the example run page. If you want to know about the format of each input, see input format.
+
+pleio uses genetic correlation and error correlation as input. These matrices should use software, such as ldsc, that can obtain genetic (non-genetic) correlations between characteristics using full-length genomic data.
