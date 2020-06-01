@@ -1,2 +1,3 @@
-PLEIO can systematically take into account heritabilities and genetic correlations for the mapping and interpretation of pleiotropic loci. Our framework can seamlessly combine binary and quantitative traits with differing units, providing optimal power and computational efficiency. 
+If you do not have data available for `pleio`, you can download the following data and run an analysis.
 
+[UKB_18_traits](https://www.dropbox.com/s/jn0syfoes5qv96v/UKB_tratis_CHR1.zip?dl=0)
