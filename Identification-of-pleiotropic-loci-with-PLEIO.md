@@ -10,8 +10,8 @@ wget https://www.dropbox.com/s/jn0syfoes5qv96v/UKB_tratis_CHR1.zip
 unzip UKB_tratis_CHR1.zip -d example
 
 # run pleio
-./pleio.py \ 
---metain example/ input.txt.gz \
+./pleio \ 
+--metain example/input.txt.gz \
 --sg example/sg.txt.gz \
 --ce example/re.txt.gz \
 --nis 100000 \
