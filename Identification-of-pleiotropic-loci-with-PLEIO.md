@@ -41,13 +41,13 @@ Run the following command from the directory where `pleio` is installed:
 
 ```
 ./pleio \ 
---metain input.txt.gz \
---sg sg.txt.gz \
---ce re.txt.gz \
+--metain example/input.txt.gz \
+--sg example/sg.txt.gz \
+--ce example/re.txt.gz \
 --nis 100000 \
 --parallel \
 --create \
---out output
+--out example/output
 ```
 
 In the command above, users should specify the full path to the following files:
