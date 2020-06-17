@@ -4,7 +4,7 @@ This walkthrough aims to help you understand the whole analysis process using `p
  - Task 1: Learn how to identify noble pleiotropic loci of 18 cardiovascular disease related traits by conducting association analysis with `pleio` (python package)
  - Task 2: Learn how to generate a pleiotropy plot using `pleiotropyPLot` (R package). Here, we provide examplary code (example.R) that can generate pleiotropy plot of a SNP `rs12073392`.
 
-# Requirements and dependencies
+## Requirements and dependencies
 In this tutorial, you will use R package `pleiotropyPlot` to generate a circular plot that help you understand the genetic structure of a SNP between multiple different traits.
 In order to run `pleiotropyPlot`, the following R dependencies must be installed in your system
 
@@ -24,7 +24,7 @@ install_github("cuelee/pleiotropyPlot")
 
 <br>
 
-# Download example data set
+## Download example data set
 Run the following command from the directory where `pleio` is installed:
 ```
 wget https://www.dropbox.com/s/d1pbtb6wjlj1unv/CVD_18_CHR1.zip
@@ -35,7 +35,7 @@ cd example
 
 <br>
 
-# Run PLEIO
+## Run PLEIO
 
 Run the following command from the directory where `pleio` is installed:
 
@@ -60,7 +60,7 @@ This command will generate analysis results (where the path and the filename can
 2. `output.log`: this file contains a log.
 3. `output.txt.gz`: This file provides the association results of the `pleio` analysis.
 
-# 6. Run pleiotropyPlot 
+## Run pleiotropyPlot 
 
 `pleiotropyPlot` uses multiple inputs, each of which requires unique data type and structure. 
 To make this preprocess easy for users, we provide the example.R code, which automatically processes the input files and generates an examplary result.
