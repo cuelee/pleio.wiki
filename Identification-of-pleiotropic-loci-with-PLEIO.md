@@ -27,8 +27,8 @@ install_github("cuelee/pleiotropyPlot")
 ## Download example data set
 Run the following command from the directory where `pleio` is installed:
 ```
-wget https://www.dropbox.com/s/d1pbtb6wjlj1unv/CVD_18_CHR1.zip
-wget https://www.dropbox.com/s/pg81dyk23byq9xq/example.R
+wget http://software.buhmhan.com/PLEIO/example/CVD_18_CHR1.zip
+wget http://software.buhmhan.com/PLEIO/example/example.R
 unzip CVD_18_CHR1.zip -d example
 cd example
 ```
