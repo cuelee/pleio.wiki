@@ -1,7 +1,7 @@
 # PLEIO walkthrough 
 This walkthrough aims to help you understand the whole analysis process using `pleio` and `pleiotropyPlot`.
 
- - Task 1: Learn how to identify noble pleiotropic loci of 18 cardiovascular disease related traits by conducting association analysis with `pleio` (python package)
+ - Task 1: Learn how to identify novel pleiotropic loci of 18 cardiovascular disease related traits by conducting association analysis with `pleio` (python package)
  - Task 2: Learn how to generate a pleiotropy plot using `pleiotropyPLot` (R package). Here, we provide examplary code (example.R) that can generate pleiotropy plot of a SNP `rs12073392`.
 
 ## Requirements and dependencies
