@@ -1,1 +1,1 @@
-d
+PLEIO calculates genetic covariance and environmental correlation matrix in summary statistics and provides ldsc_preprocess code to automatically generate PLEIO input file. This code can be found in the default installation path of PLEIO.
