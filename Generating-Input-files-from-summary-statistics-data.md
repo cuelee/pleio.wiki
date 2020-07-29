@@ -1,6 +1,6 @@
-`PLEIO` provides `ldsc_preprocess` code to automatically estimate genetic covariance and environmental correlation matrices and generate standardized summary statistics data using [LDSC](https://github.com/bulik/ldsc) software. The code (`ldsc_preprocess`) can be found in the default installation path of `PLEIO`.
+`PLEIO` provides `ldsc_preprocess`. `ldsc_preprocess` provides automated process for estimating both genetic covariance and environmental correlation matrices and generating the standardized summary statistics data using [LDSC](https://github.com/bulik/ldsc) software. The code (`ldsc_preprocess`) can be found in the default installation path of `PLEIO`.
 
-For the use of `ldsc_preprocess`, you have to install `LDSC` in the path where `PLEIO` is installed.
+For the use of `ldsc_preprocess`, you have to install `LDSC` in the directory where `PLEIO` is installed. Use the following command at where the `PLEIO` is installed: 
 ```
 git clone https://github.com/bulik/ldsc.git
 ```
