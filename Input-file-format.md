@@ -4,7 +4,7 @@ The following three inputs are required to proceed with `PLEIO` analysis.
 2. genetic covariance matrix
 3. error correlation matrix
 
-`PLEIO` offers `ldsc_preprocess`, a python code that automatically generate the three inputs files required for the PLEIO analysis. For more information, please check Here[http://].
+`PLEIO` offers `ldsc_preprocess`, a python code that automatically generate the three inputs files required for the PLEIO analysis. For more information, please check Here[https://github.com/hanlab-SNU/pleio/wiki/generating-Input-files-from-summary-statistics-data].
 
 
 ## summary statistics
