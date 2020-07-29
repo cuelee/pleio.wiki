@@ -11,6 +11,8 @@ conda env create --file environment.yml
 source activate ldsc
 ```
 Once the above has completed, you can run:
+```
 ./ldsc/ldsc.py -h
 ./ldsc/munge_sumstats.py -h
 ./ldsc_preprocess
+```
