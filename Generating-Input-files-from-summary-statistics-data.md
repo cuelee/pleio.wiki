@@ -1,4 +1,4 @@
-`ldsc_preprocess`, which can be found in the default installation path of `PLEIO`, provides automated process for generating PLEIO input using [LDSC software](https://github.com/bulik/ldsc). This code takes multiple summary statistics (which has LDSC sumstats.gz format) as input, estimates both genetic covariance and environmental correlation matrices across traits, and generates the PLEIO's input standardized summary statistics data.
+`ldsc_preprocess`, located in the standard installation path of` PLEIO`, offers an automated process for generating PLEIO inputs with [LDSC software] (https://github.com/bulik/ldsc). This code uses multi-summary statistics data (formatted as standard LDSC input) as input, estimates both genetic covariance and environmental correlation matrices across traits, and generates the standardized summary statistical data entered by PLEIO.
 
 For the use of `ldsc_preprocess`, you have to install `LDSC` in the directory where `PLEIO` is installed. Use the following command at where the `PLEIO` is installed: 
 ```
@@ -16,10 +16,9 @@ Once the above has completed, you can run:
 ./ldsc/munge_sumstats.py -h
 ./ldsc_preprocess
 ```
+The following tutorial explains how to generate PLEIO input using example data set. This tutorial requires downloading of approximately 50 MB of data.
 
-The tutorial below explains how to create PLEIO inputs. This tutorial requires downloading about 50 MB of data.
-
-If you want to generate PLEIO input files using UKBB summary statistics of Major coronary heart disease event and Triglyceride, type these commands from where you installed PLEIO:
+In the directory where you installed PLEIO, please enter the following command to create a PLEIO input file of summary statistics of Major coronary heart disease event and triglycerides obtained from UKBB samples.
 ```
 wget https://www.dropbox.com/s/ot5s64pia2pzfle/I9_CHD.ldsc.imputed_v3.both_sexes.tsv.bgz
 wget https://www.dropbox.com/s/trurm9n3nkaki2z/30870_irnt.imputed_v3.ldsc.both_sexes.tsv.gz
