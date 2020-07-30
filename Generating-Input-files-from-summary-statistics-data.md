@@ -41,11 +41,12 @@ cd output
 ```
 
 This code produces the following five result files.
+```
 1. metain.txt.gz : This file contains the standardized effect sizes and corresponding standard errors of input summary statistics
 2. sg.txt.gz : Genetic covariance matrix
 3. ce.txt.gz : Environmental correlation matrix 
 4. snps.txt.gz : The list of included genetic variants(SNPs) 
 5. log.txt : Log file
-
+```
 
 
