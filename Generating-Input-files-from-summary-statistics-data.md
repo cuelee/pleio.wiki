@@ -17,9 +17,7 @@ Once the above has completed, you can run:
 ./ldsc_preprocess
 ```
 
-The tutorial below explains how to create PLEIO inputs using the two summary statistics provided by [LDSC GitHub Wiki](https://github.com/bulik/ldsc/wiki/Heritability-and-Genetic-Correlation) page. 
-
-This tutorial requires downloading about 50 MB of data.
+The tutorial below explains how to create PLEIO inputs. This tutorial requires downloading about 50 MB of data.
 
 If you want to generate PLEIO input files using UKBB summary statistics of Major coronary heart disease event and Triglyceride, type these commands from where you installed PLEIO:
 ```
