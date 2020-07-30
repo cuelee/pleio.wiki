@@ -5,7 +5,7 @@ For the use of `ldsc_preprocess`, you have to install `LDSC` in the directory wh
 git clone https://github.com/bulik/ldsc.git
 ```
 
-In order to install the Python dependencies, you will need the Anaconda Python distribution and package manager. After installing Anaconda, run the following commands to create an environment with LDSC's dependencies:
+In order to install the Python dependencies, you will need the Anaconda Python distribution and package manager. After installing Anaconda, run the following commands to create an environment with `LDSC`'s dependencies:
 ```
 conda env create --file environment.yml
 source activate ldsc
@@ -16,9 +16,9 @@ Once the above has completed, you can run:
 ./ldsc/munge_sumstats.py -h
 ./ldsc_preprocess
 ```
-The following tutorial explains how to generate PLEIO input using example data set. This tutorial requires downloading of approximately 50 MB of data.
+The following tutorial explains how to generate `PLEIO` input using example data set. This tutorial requires downloading of approximately 50 MB of data.
 
-In the directory where you installed PLEIO, please enter the following command to create a PLEIO input file of summary statistics of Major coronary heart disease event and triglycerides obtained from UKBB samples.
+In the directory where you installed `PLEIO`, please enter the following command to create a `PLEIO` input file of summary statistics of Major coronary heart disease event and triglycerides obtained from UKBB samples.
 ```
 wget https://www.dropbox.com/s/ot5s64pia2pzfle/I9_CHD.ldsc.imputed_v3.both_sexes.tsv.bgz
 wget https://www.dropbox.com/s/trurm9n3nkaki2z/30870_irnt.imputed_v3.ldsc.both_sexes.tsv.gz
