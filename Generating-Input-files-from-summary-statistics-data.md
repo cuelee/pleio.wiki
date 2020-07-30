@@ -1,4 +1,4 @@
-`PLEIO` package contains `ldsc_preprocess` which provides automated process for estimating both genetic covariance and environmental correlation matrices and generating the standardized summary statistics data using [LDSC](https://github.com/bulik/ldsc) software. The code  can be found in the default installation path of `PLEIO`.
+`PLEIO` package contains `ldsc_preprocess` which provides automated process for estimating both genetic covariance and environmental correlation matrices across multiple traits using [LDSC](https://github.com/bulik/ldsc) software and generating the standardized summary statistics data for `PLEIO` analysis. This code can be found in the default installation path of `PLEIO`.
 
 For the use of `ldsc_preprocess`, you have to install `LDSC` in the directory where `PLEIO` is installed. Use the following command at where the `PLEIO` is installed: 
 ```
@@ -16,4 +16,7 @@ Once the above has completed, you can run:
 ./ldsc/munge_sumstats.py -h
 ./ldsc_preprocess
 ```
+
+The tutorial provided below explains how to create PLEIO inputs using the two summary statistics provided by [LDSC GitHub](https://github.com/bulik/ldsc/wiki/Heritability-and-Genetic-Correlation).
+
 
