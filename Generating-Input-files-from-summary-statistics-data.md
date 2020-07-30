@@ -33,6 +33,12 @@ gunzip -c I9_CHD.ldsc.imputed_v3.both_sexes.tsv.bgz > I9_CHD.ldsc.imputed_v3.bot
 gunzip -c 30870_irnt.imputed_v3.ldsc.both_sexes.tsv.gz > 30870_irnt.imputed_v3.ldsc.both_sexes.tsv
 tar -jxvf eur_w_ld_chr.tar.bz2
 bunzip2 w_hm3.snplist.bz2
+
+./ldsc_preprocess \
+ --input ldsc_preprocess_input.txt \
+ --ref-ld-chr eur_w_ld_chr/ \
+ --w-ld-chr eur_w_ld_chr/
+ --out output
 ```
 
 
