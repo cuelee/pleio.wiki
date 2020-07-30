@@ -17,6 +17,6 @@ Once the above has completed, you can run:
 ./ldsc_preprocess
 ```
 
-The tutorial provided below explains how to create PLEIO inputs using the two summary statistics provided by [LDSC GitHub](https://github.com/bulik/ldsc/wiki/Heritability-and-Genetic-Correlation).
+The tutorial provided below explains how to create PLEIO inputs using the two summary statistics provided by [LDSC GitHub Wiki](https://github.com/bulik/ldsc/wiki/Heritability-and-Genetic-Correlation).
 
 
