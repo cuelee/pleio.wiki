@@ -1,4 +1,4 @@
-`ldsc_preprocess`, which can be found in the default installation path of `PLEIO`, provides automated process for generating PLEIO input using [LDSC](https://github.com/bulik/ldsc) software. This code takes multiple summary statistics (which has LDSC sumstats.gz format) as input, estimates both genetic covariance and environmental correlation matrices across traits, and generates the PLEIO's input standardized summary statistics data.
+`ldsc_preprocess`, which can be found in the default installation path of `PLEIO`, provides automated process for generating PLEIO input using [LDSC software](https://github.com/bulik/ldsc). This code takes multiple summary statistics (which has LDSC sumstats.gz format) as input, estimates both genetic covariance and environmental correlation matrices across traits, and generates the PLEIO's input standardized summary statistics data.
 
 For the use of `ldsc_preprocess`, you have to install `LDSC` in the directory where `PLEIO` is installed. Use the following command at where the `PLEIO` is installed: 
 ```
