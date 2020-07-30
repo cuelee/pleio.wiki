@@ -33,10 +33,12 @@ tar -jxvf eur_w_ld_chr.tar.bz2
 bunzip2 w_hm3.snplist.bz2
 
 ./ldsc_preprocess \
- --input ldsc_preprocess_input.txt \
+ --input input_list.txt \
  --ref-ld-chr eur_w_ld_chr/ \
- --w-ld-chr eur_w_ld_chr/
+ --w-ld-chr eur_w_ld_chr/ \
  --out output
+
+cd output
 ```
 
 
