@@ -9,8 +9,8 @@ In this tutorial, you will use R package `pleiotropyPlot` to generate a circular
 In order to run `pleiotropyPlot`, the following R dependencies must be installed in your system
 
 - R >= 3.6.x 
-- circlize >= 0.4.8
-- ComplexHeatmap >= v.2.0.0
+- circlize = 0.4.8
+- ComplexHeatmap = v.2.0.0
 
 To install the `pleiotropyPLot` on your local machine, please run the following commands in R:
 ```
