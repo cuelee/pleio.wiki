@@ -40,8 +40,7 @@ cd example
 Run the following command from the directory where `pleio` is installed:
 
 ```
-./pleio \ 
---metain example/input.txt.gz \
+./pleio --metain example/input.txt.gz \
 --sg example/sg.txt.gz \
 --ce example/re.txt.gz \
 --nis 100000 \
@@ -80,7 +79,7 @@ To run `example.R`, please follow the procedure:
 3. You can run `example.R` with the command:
 
 ```
-./Rscript example.R [path to `input_directory`] 
+Rscript example.R [path to `input_directory`] 
 ```
 
 This command will generate `rs12073392.jpeg` at the `input_directory`.
