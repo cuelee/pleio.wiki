@@ -7,7 +7,7 @@ git clone https://github.com/bulik/ldsc.git
 
 In order to install the Python dependencies, you will need the Anaconda Python distribution and package manager. After installing Anaconda, run the following commands to create an environment with `LDSC`'s dependencies:
 ```
-conda env create --file environment.yml
+conda env create --file ldsc/environment.yml
 source activate ldsc
 ```
 Once the above has completed, you can run:
