@@ -24,7 +24,7 @@ wget https://www.dropbox.com/s/ot5s64pia2pzfle/I9_CHD.ldsc.imputed_v3.both_sexes
 wget https://www.dropbox.com/s/trurm9n3nkaki2z/30870_irnt.imputed_v3.ldsc.both_sexes.tsv.gz
 wget https://data.broadinstitute.org/alkesgroup/LDSCORE/eur_w_ld_chr.tar.bz2
 wget https://data.broadinstitute.org/alkesgroup/LDSCORE/w_hm3.snplist.bz2
-wget http://software.buhmhan.com/PLEIO/LDSC_preprocess/input_list.txt
+wget https://zenodo.org/record/4467094/files/input_list.txt
 
 gunzip -c I9_CHD.ldsc.imputed_v3.both_sexes.tsv.bgz > I9_CHD.ldsc.imputed_v3.both_sexes.tsv
 gunzip -c 30870_irnt.imputed_v3.ldsc.both_sexes.tsv.gz > 30870_irnt.imputed_v3.ldsc.both_sexes.tsv
