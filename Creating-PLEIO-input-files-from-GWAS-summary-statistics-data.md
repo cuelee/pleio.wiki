@@ -18,6 +18,8 @@ Once the above has completed, you can run:
 ./ldsc/munge_sumstats.py -h
 ./ldsc_preprocess
 ```
+
+# Use of ldsc_preprocess using example files 
 The following tutorial explains how to generate `PLEIO` input using example data set. This tutorial requires downloading of approximately 50 MB of data.
 
 In the directory where you installed `PLEIO`, please enter the following command to create a `PLEIO` input file of summary statistics of Major coronary heart disease event and triglycerides obtained from UKBB samples.
