@@ -16,7 +16,7 @@ If you are new to data analysis with PLEIO, you can proceed with the analysis by
 ### The input file format
 Let assume that we combines three summary statistics named 'trait_A', 'trait_B', and 'trait_C'
 
-*** summary statistics of multi-trait (meta-analysis input)
+* summary statistics of multi-trait (meta-analysis input)
 In this text file, the first column name is'SNP' followed by the column name of the effect size and standard error of each characteristic.
 
 E.g, 
