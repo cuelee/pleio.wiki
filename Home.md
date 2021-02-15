@@ -6,6 +6,7 @@ Welcome to the `PLEIO` wiki. This `Home` wiki page provides an overview of the v
 1. the effect sizes estimates and standardized errors of each summary statistics in a standardized scale
 2. Genetic correlation matrix between features included in the analysis
 3. Non-genetic correlation matrix between features included in the analysis
+
 where the formats of these input files can be found elsewhere [LINK]()
 
 This task involves converting the observed effect size and standard error to different scales, and because of this, generating the above input can be difficult for non-experts. To support this task, we provide an automation code "ldsc_preprocess" that automatically generates inputs to PLEIO.
