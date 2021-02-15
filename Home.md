@@ -9,9 +9,9 @@ If you are new to data analysis with PLEIO, you can proceed with the analysis by
 
 `PLEIO` requires the following three inputs to conduct joint-analysis of multiple traits.
 
-1. the effect sizes estimates and standardized errors of each summary statistics in a standardized scale
-2. Genetic covariance matrix between features included in the analysis
-3. Non-genetic covariance matrix between features included in the analysis
+1. The effect sizes estimates and standardized errors of each summary statistics in a standardized scale
+2. Genetic covariance matrix between traits included in the analysis
+3. Environmental correlation matrix between traits included in the analysis
 
 ### The input file format
 Let assume that we combines three summary statistics named 'trait_A', 'trait_B', and 'trait_C'
@@ -19,7 +19,7 @@ Let assume that we combines three summary statistics named 'trait_A', 'trait_B',
 1. meta-analysis input data
 A single text file (can be gzipped) with header where the first column name is 'SNP' followed by effect size('[trait name]_beta') and standard error('[trait name]_se') of each trait.
 
-E.g, 
+(Example)
 |SNP|trait_A_beta|trait_A_se|trait_B_beta|trait_B_se|trait_C_beta|trait_C_se|
 |---|---|---|---|---|---|---|
 |rs12|0.23|0.01|0.1|0.02|0.94|0.08|
@@ -29,14 +29,22 @@ E.g,
 2. Genetic covariance matrix 
 A single text file (can be gzipped) of N by N matrix (where N is the number of traits) with header (trait names)
 
-E.g,
+(Example)
 |trait_A|trait_B|trait_C|
 |---|---|---|
 |1.3|0.23|0.04|
 |0.23|2.3|0.01|
 |0.04|0.01|1.1|
 
+3. Environmental correlation matrix 
+A single text file (can be gzipped) of N by N matrix (where N is the number of traits) with header (trait names)
 
+(Example)
+|trait_A|trait_B|trait_C|
+|---|---|---|
+|1.01|0.3|0.04|
+|0.3|0.99|0.45|
+|0.04|0.45|1.0|
 
 This task involves converting the observed effect size and standard error to different scales, and because of this, generating the above input can be difficult for non-experts. To support this task, we provide an automation code "ldsc_preprocess" that automatically generates inputs to PLEIO.
 
