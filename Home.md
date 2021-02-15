@@ -3,8 +3,9 @@
 Welcome to the `PLEIO` wiki. This `Home` wiki page provides an overview of the various functions provided by `PLEIO`. PLEIO offers software packages consisting of several executable files. The wiki pages, one for each executable, provide detailed explanations and examples for each executable.
 
 # Overview
+**If you want to conduct a PLEIO analysis and have collected multiple GWAS summary statistics for various traits, you can proceed with your analysis in the order of the instructions provided below.** 
+
 ## Preparation for PLEIO analysis 
-**If you have collected several GWAS summary statistics for PLEIO analysis, use ldsc_preprocess to generate standard input for PLEIO analysis, as instructed on the following [wiki page](https://github.com/cuelee/pleio/wiki/Generating-Input-files-from-summary-statistics-data).** 
 
 `PLEIO` requires the following three inputs to conduct joint-analysis of multiple traits.
 
