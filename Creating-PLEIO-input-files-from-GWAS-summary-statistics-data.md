@@ -1,5 +1,7 @@
+# What is ldsc_preprocess?
 `ldsc_preprocess`, located in the standard installation path of` PLEIO`, offers an automated process for generating PLEIO inputs with [LDSC software] (https://github.com/bulik/ldsc). This code uses multi-summary statistics data (formatted as standard LDSC input) as input, estimates both genetic covariance and environmental correlation matrices across traits, and generates the standardized summary statistical data entered by PLEIO.
 
+# pre-requirements to use ldsc_preprocess
 For the use of `ldsc_preprocess`, you have to install `LDSC` in the directory where `PLEIO` is installed. Use the following command at where the `PLEIO` is installed: 
 ```
 git clone https://github.com/bulik/ldsc.git
