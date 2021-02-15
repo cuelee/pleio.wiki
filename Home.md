@@ -17,8 +17,9 @@ If you are new to data analysis with PLEIO, you can proceed with the analysis by
 Let assume that we combines three summary statistics named 'trait_A', 'trait_B', and 'trait_C'
 
 1. summary statistics of multi-trait (meta-analysis input)
-In this text file, the first column name is 'SNP', followed by the column names of effect size and standard error for each trait as follows: [trait name]_beta','[train name]_se'
+In this text file, the first column name is'SNP' followed by the column name of the effect size and standard error of each characteristic.
 
+E.g, 
 |SNP|trait_A_beta|trait_A_se|trait_B_beta|trait_B_se|trait_C_beta|trait_C_se|
 |---|---|---|---|---|---|---|
 |rs12|0.23|0.01|0.23|0.01|0.23|0.01|
