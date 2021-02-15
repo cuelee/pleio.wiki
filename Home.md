@@ -45,5 +45,5 @@ A single text file (can be gzipped) of N by N matrix (where N is the number of t
 |0.3|0.99|0.45|
 |0.04|0.45|1.0|
 
-**This task involves converting the observed effect size and standard error to different scales, and because of this, generating the above input can be difficult for non-experts. To support this task, we provide an automation code "ldsc_preprocess" that automatically generates inputs to PLEIO.**
+**This task involves converting the observed effect size and standard error to other scales, which can make generating the above inputs difficult for non-experts. Instead, users can use the automation code "ldsc_preprocess" provided by PLEIO to generate the inputs of PLEIO listed above. Please check [HERE](https://github.com/cuelee/pleio/wiki/Generating-Input-files-from-summary-statistics-data) for more details. .**
 
