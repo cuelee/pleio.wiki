@@ -20,6 +20,7 @@ Let assume that we combines three summary statistics named 'trait_A', 'trait_B',
 A single text file (can be gzipped) with header where the first column name is 'SNP' followed by effect size('[trait name]_beta') and standard error('[trait name]_se') of each trait.
 
 (Example)
+
 |SNP|trait_A_beta|trait_A_se|trait_B_beta|trait_B_se|trait_C_beta|trait_C_se|
 |---|---|---|---|---|---|---|
 |rs12|0.23|0.01|0.1|0.02|0.94|0.08|
@@ -28,6 +29,7 @@ A single text file (can be gzipped) with header where the first column name is '
 
 2. Genetic covariance matrix 
 A single text file (can be gzipped) of N by N matrix (where N is the number of traits) with header (trait names)
+
 |trait_A|trait_B|trait_C|
 |---|---|---|
 |1.3|0.23|0.04|
@@ -36,6 +38,7 @@ A single text file (can be gzipped) of N by N matrix (where N is the number of t
 
 3. Environmental correlation matrix 
 A single text file (can be gzipped) of N by N matrix (where N is the number of traits) with header (trait names)
+
 |trait_A|trait_B|trait_C|
 |---|---|---|
 |1.01|0.3|0.04|
