@@ -26,7 +26,7 @@ E.g,
 |rs24|0.93|0.1|0.09|0.005|0.23|0.1|
 |rs36|1.32|0.06|0.02|0.04|1.3|0.02| 
 
-2. Genetic correlation matrix 
+2. Genetic covariance matrix 
 A single text file (can be gzipped) of N by N matrix (where N is the number of traits) with header (trait names)
 
 E.g,
