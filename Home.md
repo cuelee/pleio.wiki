@@ -28,8 +28,6 @@ A single text file (can be gzipped) with header where the first column name is '
 
 2. Genetic covariance matrix 
 A single text file (can be gzipped) of N by N matrix (where N is the number of traits) with header (trait names)
-
-(Example)
 |trait_A|trait_B|trait_C|
 |---|---|---|
 |1.3|0.23|0.04|
@@ -38,8 +36,6 @@ A single text file (can be gzipped) of N by N matrix (where N is the number of t
 
 3. Environmental correlation matrix 
 A single text file (can be gzipped) of N by N matrix (where N is the number of traits) with header (trait names)
-
-(Example)
 |trait_A|trait_B|trait_C|
 |---|---|---|
 |1.01|0.3|0.04|
