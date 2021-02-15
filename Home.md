@@ -4,7 +4,7 @@ Welcome to the `PLEIO` wiki. This `Home` wiki page provides an overview of the v
 
 # Overview
 ## Preparation for PLEIO analysis 
-- If you have collected several GWAS summary statistics for PLEIO analysis, use ldsc_preprocess to generate standard input for PLEIO analysis, as instructed on the following [wiki page](https://github.com/cuelee/pleio/wiki/Generating-Input-files-from-summary-statistics-data). 
+**If you have collected several GWAS summary statistics for PLEIO analysis, use ldsc_preprocess to generate standard input for PLEIO analysis, as instructed on the following [wiki page](https://github.com/cuelee/pleio/wiki/Generating-Input-files-from-summary-statistics-data).** 
 
 `PLEIO` requires the following three inputs to conduct joint-analysis of multiple traits.
 
