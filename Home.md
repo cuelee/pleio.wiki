@@ -45,5 +45,4 @@ A single text file (can be gzipped) of N by N matrix (where N is the number of t
 |0.3|0.99|0.45|
 |0.04|0.45|1.0|
 
-**This task involves converting the observed effect size and standard error to standardized scales described in the [manuscript](https://www.sciencedirect.com/science/article/abs/pii/S0002929720304353), which can be difficult for non-experts. Instead, users can use the automation code "ldsc_preprocess" provided by PLEIO to generate the inputs listed above. Please check [HERE](https://github.com/cuelee/pleio/wiki/Generating-Input-files-from-summary-statistics-data) for more details. .**
-
+"ldsc_preprocess" standardizes the observed effect size according to the method proposed in the [PLEIO paper](https://www.sciencedirect.com/science/article/abs/pii/S0002929720304353), and calculates the correlation matrix using LDSC. For more information on how to use "ldsc_preprocess" check [here](https://github.com/cuelee/pleio/wiki/Generating-Input-files-from-summary-statistics-data). 
