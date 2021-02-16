@@ -3,7 +3,7 @@
 Welcome to the `PLEIO` wiki. This `Home` wiki page provides an overview of the various functions provided by `PLEIO`. PLEIO offers software packages consisting of several executable files. The wiki pages, one for each executable, provide detailed explanations and examples for each executable.
 
 # Overview
-If you are new to data analysis with PLEIO, you can proceed with the analysis by following the instructions provided below.
+If you are new to PLEIO, you can proceed with the analysis by following the instructions provided below.
 
 ## Preparation for PLEIO analysis 
 
@@ -46,3 +46,23 @@ A single text file (can be gzipped) of N by N matrix (where N is the number of t
 |0.04|0.45|1.0|
 
 "ldsc_preprocess" standardizes the observed effect size according to the method proposed in the PLEIO [manuscript](https://www.sciencedirect.com/science/article/abs/pii/S0002929720304353), and calculates the correlation matrix using LDSC. For more information on how to use "ldsc_preprocess" check [here](https://github.com/cuelee/pleio/wiki/Creating-PLEIO-input-files-from-GWAS-summary-statistics-data). 
+
+## Run PLEIO
+
+From here on, it is assumed that the user has followed the preceding instructions and created the following three files to be used for PLEIO analysis.
+1. Summary statistical data for meta-analysis (metain.txt.gz)
+2. Genetic covariance matrix (gencov.txt.gz)
+3. Environmental Correlation Matrix (envcor.txt.gz) 
+
+Then, start the pleio analysis with the following command line arguments. 
+
+```
+./pleio \
+--metain example/input.txt.gz \
+--sg example/sg.txt.gz \
+--ce example/re.txt.gz \
+--nis 100000 \
+--parallel \
+--create \
+--out example/output
+```
