@@ -18,6 +18,17 @@ Once the above has completed, you can run:
 ./ldsc/munge_sumstats.py -h
 ./ldsc_preprocess
 ```
+# ldsc_preprocess requires the following input
+1. --input [file]
+This file is a tab-delimited file that is required to run ldsc_preprocess. The first line is the header with the following columns: FILE, TYPE, SPREV, PPREV, NAME
+For each trait, please provide the following information.
+- FILE: the path to the input GWAS summary statistic data.
+- TYPE: a string value (quantitative or binary) that describes type of the trait.
+- SPREV: the sample prevalence value (for quantitative characteristics, use nan).
+- PPREV: the disease prevalence value (for quantitative characteristics use nan).
+- NAME: User specified name to be used in the output provided by ldsc_preprocess.
+2. --ref-ld_chr [folder] Specify the path of LD-score data required for LDSC analysis. (For more information, please check LDSC github.)
+3. --w-ld_chr [folder] Specify the path of LD-score data required for LDSC analysis. (For more information, please check LDSC github.)
 
 # Use of ldsc_preprocess using example files 
 The following tutorial explains how to generate `PLEIO` input using example data set. This tutorial requires downloading of approximately 50 MB of data.
