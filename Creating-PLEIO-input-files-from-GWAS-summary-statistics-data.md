@@ -21,6 +21,7 @@ Once the above has completed, you can run:
 # ldsc_preprocess requires the following input
 1. --input [file]
 This file is a tab-delimited file that is required to run ldsc_preprocess. The first line is the header with the following columns: FILE, TYPE, SPREV, PPREV, NAME
+
 For each trait, please provide the following information.
 - FILE: the path to the input GWAS summary statistic data.
 - TYPE: a string value (quantitative or binary) that describes type of the trait.
