@@ -23,6 +23,13 @@ Once the above has completed, you can run:
 
 For each trait, please provide the following information.
 - FILE: The path to the input GWAS summary statistic data.
+  - Important: Each GWAS summary statistics file must have the following headers:
+    - SNP: variant name
+    - N: sample number
+    - A1: risk allele
+    - A2: reference allele
+    - P: p-value
+    - Z: z-score
 - TYPE: A string value (quantitative or binary) that describes type of the trait.
 - SPREV: The sample prevalence value (for quantitative characteristics, use nan).
 - PPREV: The disease prevalence value (for quantitative characteristics use nan).
