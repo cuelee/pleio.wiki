@@ -23,7 +23,7 @@ Once the above has completed, you can run:
 
 For each trait, please provide the following information.
 - FILE: The path to the input GWAS summary statistic data.
-  - Each GWAS summary statistics file must contains the following headers:
+  - Each GWAS summary statistics files used in `ldsc_preprocess` must have the following headers:
     - SNP: variant name
     - N: sample number
     - A1: risk allele
