@@ -1,7 +1,7 @@
 # Overview
 If you are new to PLEIO, you can proceed with the analysis by following the instructions provided below.
 
-# Executable files included in the PLEIO package
+# Executable files
 1. pleio.py
 `pleio.py` is a python code that can analyze multiple GWAS summary statistics to test per-SNP associations. This python executable requires three inputs: 
 - summary statistics on a standardized scale (If you are unsure whether your summary statistics are standardized, please refer to [Here](https://github.com/cuelee/pleio/wiki/Standardization-of-raw-summary-statistics) for standardization of effect sizes.)
