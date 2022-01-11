@@ -9,7 +9,7 @@ If you are new to PLEIO, you can proceed with the analysis by following the inst
 - Environmental(Non-genetic) correlation matrix between traits
 
 2. ldsc_preprocess.py
-`ldsc_preprocess.py` is a python code that can convert a set of raw GWAS summary statistics into `pleio.py`'s inputs. `ldsc_preprocess.py` uses other 3rd party software `[ldsc](https://github.com/bulik/ldsc)` to estimate genetic covariance and environmental correlation matrices. This python executable requires three inputs: 
+`ldsc_preprocess.py` is a python code that can convert a set of raw GWAS summary statistics into `pleio.py`'s inputs. `ldsc_preprocess.py` uses other 3rd party software [`ldsc`](https://github.com/bulik/ldsc) to estimate genetic covariance and environmental correlation matrices. This python executable requires three inputs: 
 - A text file containing traits' information 
 -- path to summary statistics
 -- trait sample & population prevalence
