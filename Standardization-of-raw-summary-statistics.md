@@ -52,7 +52,7 @@ gunzip -c 30870_irnt.imputed_v3.ldsc.both_sexes.tsv.gz > 30870_irnt.imputed_v3.l
 tar -jxvf eur_w_ld_chr.tar.bz2
 bunzip2 w_hm3.snplist.bz2
 
-./ldsc_preprocess \
+./ldsc_preprocess.py \
  --input input_list.txt \
  --ref-ld-chr eur_w_ld_chr/ \
  --w-ld-chr eur_w_ld_chr/ \
