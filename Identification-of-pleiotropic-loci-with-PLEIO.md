@@ -40,7 +40,7 @@ cd example
 Run the following command from the directory where `pleio` is installed:
 
 ```
-./pleio \
+./pleio.py \
 --metain example/input.txt.gz \
 --sg example/sg.txt.gz \
 --ce example/re.txt.gz \
