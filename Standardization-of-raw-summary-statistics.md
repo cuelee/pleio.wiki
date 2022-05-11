@@ -16,7 +16,7 @@ Once the above has completed, you can run:
 ```
 ./ldsc/ldsc.py -h
 ./ldsc/munge_sumstats.py -h
-./ldsc_preprocess
+./ldsc_preprocess.py -h
 ```
 # ldsc_preprocess requires the following input
 1. --input [file]: This file is a tab-delimited file that is required to run ldsc_preprocess. The first line is the header with the following columns: FILE, TYPE, SPREV, PPREV, NAME
